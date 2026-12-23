@@ -1,0 +1,154 @@
+
+<style>
+
+body{
+    margin:0;
+    font-family:'Segoe UI',sans-serif;
+    background:#f5f7fa;
+}
+
+.container-fluid{
+    height:100vh;
+}
+
+.left-panel{
+    background:linear-gradient(135deg,#0f8fb4,#117a8b);
+    color:white;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:60px;
+}
+
+.left-content{
+    max-width:500px;
+}
+
+.left-content h1{
+    font-size:58px;
+    font-weight:700;
+}
+
+.left-content h2{
+    font-size:42px;
+    font-weight:700;
+    line-height:1.2;
+    margin-top:20px;
+}
+
+.left-content p{
+    margin-top:30px;
+    font-size:22px;
+    color:#d8eef5;
+    line-height:1.7;
+}
+
+.right-panel{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:#ffffff;
+}
+
+.login-card{
+    width:450px;
+}
+
+.logo{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.logo i{
+    font-size:50px;
+    color:#0d6efd;
+}
+
+.logo h2{
+    font-weight:700;
+    margin-top:15px;
+}
+
+.logo p{
+    color:gray;
+}
+
+.form-control,
+.form-select{
+    height:50px;
+}
+
+.btn-login{
+    height:50px;
+    font-size:18px;
+    font-weight:600;
+}
+
+.footer{
+    text-align:center;
+    margin-top:25px;
+    color:gray;
+    font-size:14px;
+}
+
+@media(max-width:991px)
+{
+
+.left-panel{
+    display:none;
+}
+
+.login-card{
+    width:90%;
+}
+}
+
+
+@media (max-width: 767.98px) {
+  .container-fluid {
+    min-height: 100vh;
+    height: auto;
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .container-fluid > .row {
+    min-height: 100vh;
+    height: auto !important;
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .right-panel {
+    min-height: 100vh;
+    padding: 24px 16px;
+  }
+
+  .login-card {
+    width: 100%;
+    max-width: 450px;
+  }
+
+  .left-content h1 {
+    font-size: clamp(2rem, 8vw, 3.6rem);
+  }
+
+  .left-content h2 {
+    font-size: clamp(1.6rem, 6vw, 2.6rem);
+  }
+}
+
+@media (max-width: 380px) {
+  .right-panel {
+    padding: 18px 12px;
+  }
+
+  .logo {
+    margin-bottom: 22px;
+  }
+
+  .logo i {
+    font-size: 42px;
+  }
+}
+</style>

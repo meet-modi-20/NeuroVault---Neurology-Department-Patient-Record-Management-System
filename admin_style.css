@@ -1,0 +1,9 @@
+<style>
+            @media print
+            {
+                body *{visibility:hidden}
+                .sidebar,.top-navbar,.filter-card,.btn-group-export{display:none!important}
+                .printable-area,.printable-area *{visibility:visible}
+                .printable-area{position:absolute;left:0;top:0;width:100%}
+            }
+            </style>

@@ -1,0 +1,367 @@
+        :root {
+            --nv-primary: #0284c7;
+            --nv-primary-dark: #0369a1;
+            --nv-primary-light: #e0f2fe;
+            --nv-secondary: #0ea5e9;
+            --nv-dark: #0f172a;
+            --nv-muted: #64748b;
+            --nv-border: #e2e8f0;
+            --nv-bg-soft: #f8fafc;
+            --nv-white: #ffffff;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            color: #334155;
+            background-color: var(--nv-white);
+            line-height: 1.6;
+        }
+
+        /* Top Navigation */
+        .navbar {
+            background-color: rgba(255, 255, 255, 0.98);
+            border-bottom: 1px solid var(--nv-border);
+            padding: 0.85rem 0;
+            backdrop-filter: blur(8px);
+        }
+
+        .navbar-brand {
+            font-weight: 700;
+            font-size: 1.35rem;
+            color: var(--nv-dark);
+            letter-spacing: -0.5px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .brand-icon {
+            width: 38px;
+            height: 38px;
+            background: linear-gradient(135deg, var(--nv-primary), var(--nv-secondary));
+            color: #fff;
+            border-radius: 8px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.1rem;
+        }
+
+        .nav-link {
+            font-weight: 500;
+            color: #475569;
+            margin: 0 0.5rem;
+            transition: color 0.2s ease;
+        }
+
+        .nav-link:hover {
+            color: var(--nv-primary);
+        }
+
+        .btn-nv-primary {
+            background-color: var(--nv-primary);
+            color: #fff;
+            font-weight: 600;
+            padding: 0.6rem 1.35rem;
+            border-radius: 8px;
+            border: 1px solid var(--nv-primary);
+            transition: all 0.2s ease;
+        }
+
+        .btn-nv-primary:hover {
+            background-color: var(--nv-primary-dark);
+            border-color: var(--nv-primary-dark);
+            color: #fff;
+            box-shadow: 0 4px 12px rgba(2, 132, 199, 0.25);
+        }
+
+        .btn-nv-outline {
+            background-color: transparent;
+            color: var(--nv-primary-dark);
+            font-weight: 600;
+            padding: 0.6rem 1.35rem;
+            border-radius: 8px;
+            border: 1px solid #cbd5e1;
+            transition: all 0.2s ease;
+        }
+
+        .btn-nv-outline:hover {
+            background-color: var(--nv-primary-light);
+            border-color: var(--nv-primary);
+            color: var(--nv-primary-dark);
+        }
+
+        /* Hero Section */
+        .hero-section {
+            padding: 5.5rem 0 4.5rem 0;
+            background: linear-gradient(180deg, #f0f9ff 0%, #ffffff 100%);
+            border-bottom: 1px solid var(--nv-border);
+        }
+
+        .badge-department {
+            background-color: var(--nv-primary-light);
+            color: var(--nv-primary-dark);
+            font-weight: 600;
+            font-size: 0.8rem;
+            padding: 0.4rem 0.85rem;
+            border-radius: 50px;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            margin-bottom: 1.25rem;
+        }
+
+        .hero-title {
+            font-size: 2.75rem;
+            font-weight: 800;
+            color: var(--nv-dark);
+            letter-spacing: -1px;
+            line-height: 1.2;
+            margin-bottom: 1.25rem;
+        }
+
+        .hero-subtitle {
+            font-size: 1.15rem;
+            color: var(--nv-muted);
+            margin-bottom: 2rem;
+            max-width: 580px;
+        }
+
+        /* Clinical Status Panel (Hero Right) */
+        .clinical-panel {
+            background: #ffffff;
+            border: 1px solid var(--nv-border);
+            border-radius: 14px;
+            box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+            padding: 1.75rem;
+        }
+
+        .panel-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding-bottom: 1rem;
+            margin-bottom: 1rem;
+            border-bottom: 1px solid var(--nv-border);
+        }
+
+        .status-indicator {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: #16a34a;
+        }
+
+        .status-dot {
+            width: 8px;
+            height: 8px;
+            background-color: #16a34a;
+            border-radius: 50%;
+        }
+
+        .clinical-metric-card {
+            background: var(--nv-bg-soft);
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            padding: 0.85rem 1rem;
+            margin-bottom: 0.75rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        /* Section Header */
+        .section-tag {
+            color: var(--nv-primary);
+            font-size: 0.85rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 0.5rem;
+        }
+
+        .section-title {
+            font-weight: 700;
+            color: var(--nv-dark);
+            font-size: 2rem;
+            letter-spacing: -0.5px;
+            margin-bottom: 1rem;
+        }
+
+        .section-subtitle {
+            color: var(--nv-muted);
+            font-size: 1.05rem;
+            max-width: 680px;
+            margin: 0 auto 3rem auto;
+        }
+
+        /* Feature Cards */
+        .feature-card {
+            background: #ffffff;
+            border: 1px solid var(--nv-border);
+            border-radius: 12px;
+            padding: 1.75rem;
+            height: 100%;
+            transition: all 0.2s ease;
+        }
+        button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+        .feature-card:hover {
+            border-color: #cbd5e1;
+            box-shadow: 0 10px 25px rgba(2, 132, 199, 0.08);
+            transform: translateY(-2px);
+        }
+
+        .feature-icon-wrapper {
+            width: 46px;
+            height: 46px;
+            border-radius: 10px;
+            background-color: var(--nv-primary-light);
+            color: var(--nv-primary);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.25rem;
+            margin-bottom: 1.25rem;
+        }
+
+        .feature-title {
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: var(--nv-dark);
+            margin-bottom: 0.65rem;
+        }
+
+        .feature-desc {
+            font-size: 0.925rem;
+            color: var(--nv-muted);
+            margin-bottom: 0;
+            line-height: 1.55;
+        }
+
+        /* Workflow Step Cards */
+        .workflow-card {
+            position: relative;
+            background: #ffffff;
+            border: 1px solid var(--nv-border);
+            border-radius: 12px;
+            padding: 1.5rem;
+            text-align: center;
+            height: 100%;
+        }
+
+        .step-number {
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            background: var(--nv-dark);
+            color: #fff;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 0.85rem;
+            margin-bottom: 1rem;
+        }
+
+        /* Role Cards */
+        .role-card {
+            background: #ffffff;
+            border: 1px solid var(--nv-border);
+            border-radius: 12px;
+            padding: 1.75rem;
+            height: 100%;
+            border-top: 4px solid var(--nv-primary);
+        }
+
+        .role-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 1rem;
+        }
+
+        .role-avatar {
+            width: 44px;
+            height: 44px;
+            border-radius: 8px;
+            background-color: var(--nv-primary-light);
+            color: var(--nv-primary-dark);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+        }
+
+        /* Key Benefits Section */
+        .benefit-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 14px;
+            margin-bottom: 1.35rem;
+        }
+
+        .benefit-icon {
+            color: var(--nv-primary);
+            font-size: 1.1rem;
+            margin-top: 3px;
+        }
+
+        /* Call To Action */
+        .cta-section {
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            color: #ffffff;
+            border-radius: 16px;
+            padding: 3.5rem 2.5rem;
+        }
+
+        /* Footer */
+        .footer {
+            background-color: var(--nv-bg-soft);
+            border-top: 1px solid var(--nv-border);
+            padding: 3.5rem 0 2rem 0;
+            font-size: 0.925rem;
+            color: var(--nv-muted);
+        }
+
+        .footer-title {
+            color: var(--nv-dark);
+            font-weight: 700;
+            font-size: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        .footer-links {
+            list-style: none;
+            padding-left: 0;
+            margin-bottom: 0;
+        }
+
+        .footer-links li {
+            margin-bottom: 0.65rem;
+        }
+
+        .footer-links a {
+            color: var(--nv-muted);
+            text-decoration: none;
+            transition: color 0.2s ease;
+        }
+
+        .footer-links a:hover {
+            color: var(--nv-primary);
+        }

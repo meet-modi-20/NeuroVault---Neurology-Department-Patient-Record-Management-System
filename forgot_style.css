@@ -1,0 +1,49 @@
+<style>
+
+        body {
+            background: #f5f7fb;
+        }
+
+        .forgot-container {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .forgot-box {
+            width: 100%;
+            max-width: 430px;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 18px rgba(0,0,0,0.08);
+        }
+
+        .forgot-icon {
+            width: 55px;
+            height: 55px;
+            border-radius: 50%;
+            background: #eef4ff;
+            color: var(--primary-color);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 15px;
+            font-size: 22px;
+        }
+
+    
+
+@media (max-width: 480px) {
+  .forgot-container {
+    min-height: 100vh;
+    padding: 14px;
+  }
+
+  .forgot-box {
+    padding: 22px 18px;
+  }
+}
+</style>
